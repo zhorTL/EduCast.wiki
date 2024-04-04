@@ -8,7 +8,7 @@ EduCast s'appuie sur l'apprentissage par l'écoute et l'interaction pour offrir 
 Notre objectif principal est de fournir aux utilisateurs une expérience d'apprentissage immersive et interactive, tout en favorisant une approche sociocognitive qui reconnaît l'importance de l'interaction sociale dans la construction du savoir.
 
 # Fonctionnalités 
-### Fonctionnalités principales 
-1. Création de Podcasts et streaming éducatif 
+1. Fonctionnalités principales 
+* Création de Podcasts et streaming éducatif 
 Nous travaillons sur l'exploration d'une vaste bibliothèque de contenus audio et vidéo de haute qualité, offrant des cours complets, des tutoriels, des conférences et des interviews d'experts. Notre plateforme vous permet d'accéder facilement à une variété de sujets éducatifs.
 
