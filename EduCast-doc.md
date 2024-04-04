@@ -18,13 +18,13 @@ En tant que **streamer**, vous pouvez **créer un compte afin de pouvoir diffuse
 
 * Interaction avec le Public
 En tant que **streamer**, vous pouvez **écrire des commentaires pour interagir avec le public pendant mes diffusions en direct**.
-Gestion des Paramètres de Chaîne pour les Streamers
 
-En tant que streamer, je souhaite pouvoir modifier les paramètres de ma chaîne afin d'identifier le contenu diffusé.
-Blocage ou Bannissement des Utilisateurs pour les Administrateurs
+* Gestion des Paramètres de Chaîne pour les Streamers
+En tant que **streamer**, vous pouvez **modifier les paramètres de ma chaîne afin d'identifier le contenu diffusé**.
 
-En tant qu'administrateur du site, je souhaite pouvoir bloquer ou bannir des utilisateurs en cas de violation grave des règles de la communauté, afin d'assurer le respect des règles établies.
-Consultation des Statistiques de Vues pour les Administrateurs
+* Blocage ou Bannissement des Utilisateurs pour les Administrateurs
+En tant qu'**administrateur** du site, vous pouvez **bloquer ou bannir des utilisateurs en cas de violation grave des règles de la communauté**, afin d'assurer le respect des règles établies.
 
-En tant qu'administrateur du site, je souhaite voir les statistiques des vues pour chaque streamer afin d'évaluer la popularité et l'engagement des différents utilisateurs sur la plateforme.
+* Consultation des Statistiques de Vues pour les Administrateurs
+En tant qu'**administrateur du site**, vous pouvez **voir les statistiques des vues pour chaque streamer afin d'évaluer la popularité et l'engagement des différents utilisateurs sur la plateforme**.
 
