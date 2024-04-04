@@ -1,10 +1,9 @@
 # Les technologies 
 En tenant compte des exigences fonctionnelles, des contraintes techniques et des compétences disponibles au sein de l'équipe de développement, nous avons sélectionné les technologies suivantes pour notre projet :
 
+* **React.js** et **Next.js** : Ces technologies ont été choisies en raison de leur popularité, de leur flexibilité et de leur écosystème robuste pour le développement d'applications web modernes. Next.js, en particulier, offre un rendu côté serveur et une gestion facile des routes, ce qui correspond bien aux besoins de notre projet.
 
-* **React.js **et **Next.js** : Ces technologies ont été choisies en raison de leur popularité, de leur flexibilité et de leur écosystème robuste pour le développement d'applications web modernes. Next.js, en particulier, offre un rendu côté serveur et une gestion facile des routes, ce qui correspond bien aux besoins de notre projet.
-
-* **Tailwind CSS **: Tailwind CSS adopte une approche basée sur l'utilisation de classes utilitaires pour le stylage, ce qui peut accélérer le développement en permettant le prototypage rapide et la personnalisation des composants d'interface utilisateur sans avoir à écrire de CSS personnalisé. Sa flexibilité et sa facilité d'utilisation en font un choix adapté à nos besoins en développement frontend.
+* **Tailwind CSS**: Tailwind CSS adopte une approche basée sur l'utilisation de classes utilitaires pour le stypage, ce qui peut accélérer le développement en permettant le prototypage rapide et la personnalisation des composants d'interface utilisateur sans avoir à écrire de CSS personnalisé. Sa flexibilité et sa facilité d'utilisation en font un choix adapté à nos besoins en développement frontend.
 
 * **Prisma** : Prisma est sélectionné pour ses capacités d'ORM, ce qui simplifie les interactions et la gestion de la base de données. Il s'intègre parfaitement à **Next.js** et nous permet de travailler efficacement avec **MySQL**, garantissant une manipulation fluide des données dans notre application.
 
